@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Sign Up</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Log In</h1>
+
+      <input type="text" id="email" placeholder="Enter Your Email" />
+
+      <p id="emailError"></p>
+      <div class="input-group">
+        <input
+          type="password"
+          placeholder="Enter Your Password"
+          id="passwork"
+        />
+        <i id="open" class="fa-solid fa-eye"></i>
+        <i id="close" class="fa-solid fa-eye-slash"></i>
+      </div>
+      <div class="">
+        <h2 id="charNumber">
+          Password must contain at least 4 charecters and less than 8 charecter
+        </h2>
+        <h1 id="speacialChar">
+          password must contain at least 1 spacial charecter
+        </h1>
+        <h1 id="upperCase">
+          password must contain at least 1 uppercase letter
+        </h1>
+      </div>
+      <button id="button">Click</button>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
